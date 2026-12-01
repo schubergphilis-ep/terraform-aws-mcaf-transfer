@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.1.0](https://github.com/schubergphilis-ep/terraform-aws-mcaf-transfer/compare/v2.0.0...v2.1.0) (2026-12-01)
+
+
+### 🚀 Features
+
+* session policies, stable key addresses and module-owned logging ([#2](https://github.com/schubergphilis-ep/terraform-aws-mcaf-transfer/issues/2)) ([56e0c76](https://github.com/schubergphilis-ep/terraform-aws-mcaf-transfer/commit/56e0c76bc2f6646c100c8d8994c73fc211568990))
+
 ## [2.0.0](https://github.com/schubergphilis-ep/terraform-aws-mcaf-transfer/compare/v1.0.0...v2.0.0) (2026-06-19)
 
 
@@ -45,4 +52,3 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [0.2.0](https://github.com/schubergphilis-ep/terraform-aws-mcaf-transfer/compare/v0.1.0...v0.2.0) (2019-08-23)
 
 ## 0.1.0 (2019-08-21)
-
